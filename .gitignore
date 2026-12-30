@@ -1,0 +1,34 @@
+# Generated Vivado project files
+build/
+*.xpr
+
+# Vivado generated directories
+.Xil/
+*.cache/
+*.hw/
+*.sim/
+*.runs/
+*.gen/
+*.ip_user_files/
+xsim.dir/
+
+# Logs and temporary files
+*.log
+*.jou
+*.str
+*.pb
+*.tmp
+*.backup
+
+# Simulation outputs
+*.wdb
+*.vcd
+
+# FPGA generated outputs
+*.bit
+*.ltx
+
+# Editor files
+.vscode/
+*.swp
+*~
