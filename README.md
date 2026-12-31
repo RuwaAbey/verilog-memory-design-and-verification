@@ -6,4 +6,34 @@ The objective is to develop practical skills in digital memory architectures, RT
 
 ### Projects
 
-01) 8×8 RAM Design and simulation of an eight-location, 8-bit RAM
+
+| Project | Description |
+|---|---|
+| [8×8 RAM](01_ram_8x8/) | RAM RTL design and functional verification |
+| [Synchronous FIFO](02_fifo_8x8/) | FIFO buffering with producer and FSM-based consumer modules |
+
+## Software Dependencies
+
+- AMD Xilinx Vivado 2024.2 (including XSim and target FPGA device support)
+- GNU Make
+- Bash
+- Git
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
